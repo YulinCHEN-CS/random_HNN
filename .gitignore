@@ -1,0 +1,23 @@
+# Ignore everything by default and re-include the public export surface.
+*
+
+# Repository metadata.
+!.gitignore
+!README.md
+!requirement.txt
+!requirements.txt
+
+# Keep all top-level experiment scripts.
+!/*.py
+
+# Keep only the core code packages.
+!HNN_new/
+!HNN_new/**
+!utils/
+!utils/**
+
+# Drop generated Python caches inside kept paths.
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
